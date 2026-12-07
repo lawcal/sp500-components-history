@@ -28,7 +28,7 @@ ADSK,0000769397,Autodesk,information_technology,1989-12-01,,2007-03-05
 ADT,0001546640,ADT Corp,industrials,2012-10-01,2016-05-03,2012-10-03
 AEE,0001002910,Ameren,utilities,1991-09-19,,2007-03-05
 AEP,0000004904,American Electric Power,utilities,1957-03-04,,2007-03-05
-AES,0000874761,AES Corporation,utilities,1998-10-02,,2007-03-05
+AES,0000874761,AES Corporation,utilities,1998-10-02,2026-12-06*,2007-03-05
 AET,0001122304,Aetna Inc,health_care,1976-06-30,2018-12-03,2007-03-05
 AFL,0000004977,Aflac,financials,1999-05-28,,2007-03-05
 AGN,0000850693,Allergan Inc,health_care,1992-02-07,2015-03-23,2007-03-05
@@ -769,6 +769,7 @@ RHT,0001087423,Red Hat Inc.,information_technology,2009-07-27,2019-07-15,2009-07
 RIG,0001451505,Transocean Inc.,energy,2007-03-05*,2009-03-07*,2007-03-05
 RIG,0001451505,Transocean,energy,2013-10-29,2017-07-26,2013-12-03
 RJF,0000720005,Raymond James Financial,financials,2017-03-20,,2017-03-18
+RKT,0001805284,Rocket Companies,financials,2026-12-04,,2026-12-06
 RL,0001037038,Ralph Lauren Corporation,consumer_discretionary,2007-02-02,,2007-03-05
 RMD,0000943819,ResMed,health_care,2017-07-26,,2017-07-26
 ROH,0000084792,Rohm & Haas,materials,2007-03-05*,2009-04-06*,2007-03-05
@@ -814,6 +815,7 @@ SLG,0001040971,SL Green Realty,real_estate,2015-03-20,2021-03-22,2015-03-20
 SLM,0001032033,SLM Corporation,financials,2007-03-05*,2014-05-01,2007-03-05
 SLR,0000835541,Solectron,information_technology,2007-03-05*,2007-10-02,2007-03-05
 SMCI,0001375365,Supermicro,information_technology,2024-03-18,,2024-03-17
+SN,0001957132,SharkNinja,consumer_discretionary,2026-12-02,,2026-12-06
 SNA,0000091440,Snap-on,industrials,1982-09-30,,2007-03-05
 SNDK,0001000180,SanDisk Corporation,information_technology,2007-03-05*,2016-05-13,2007-03-05
 SNDK,0002023554,Sandisk,information_technology,2025-11-28,,2025-12-01
@@ -856,7 +858,7 @@ TDC,0000816761,Teradata Corp.,information_technology,2007-10-01,2017-06-19,2008-
 TDG,0001260221,TransDigm Group,industrials,2016-06-03,,2016-06-03
 TDY,0001094285,Teledyne Technologies,information_technology,2020-06-22,,2020-07-15
 TE,0000350563,TECO Energy,utilities,2007-03-05*,2016-07-01,2007-03-05
-TECH,0000842023,Bio-Techne,health_care,2021-08-30,,2021-08-28
+TECH,0000842023,Bio-Techne,health_care,2021-08-30,2026-12-06*,2021-08-28
 TEG,0000916863,Integrys Energy Group Inc.,utilities,2007-02-22,2015-07-01,2007-03-05
 TEK,0000096879,"Tektronix, Inc.",information_technology,2007-03-05*,2008-01-22*,2007-03-05
 TEL,0001385157,Tyco Electronics Ltd.,information_technology,2008-01-22*,2009-04-06*,2008-01-22
