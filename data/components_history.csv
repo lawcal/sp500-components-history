@@ -75,7 +75,7 @@ APO,0001858681,Apollo Global Management,financials,2024-12-23,,2024-12-25
 APOL,0000929887,Apollo Group Inc,consumer_discretionary,2007-03-05*,2013-07-01,2007-03-05
 APP,0001751008,AppLovin,communication_services,2025-09-22,,2025-09-22
 APTV,0001521332,Aptiv,consumer_discretionary,2012-12-24,,2017-12-07
-ARE,0001035443,Alexandria Real Estate Equities,real_estate,2017-03-20,,2017-03-18
+ARE,0001035443,Alexandria Real Estate Equities,real_estate,2017-03-20,2026-12-22*,2017-03-18
 ARES,0001176948,Ares Management,financials,2025-12-11,,2025-12-12
 ARG,0000804212,Airgas Inc,materials,2009-09-09,2016-05-23,2010-07-12
 ARNC,0000004281,Arconic Inc.,industrials,1964-03-31,2020-04-01,2016-11-01
@@ -553,6 +553,7 @@ LLY,0000059478,Lilly (Eli),health_care,1970-12-31,,2007-03-05
 LM,0000704051,Legg Mason,financials,2007-03-05*,2016-12-02,2007-03-05
 LMT,0000936468,Lockheed Martin,industrials,1957-03-04,,2007-03-05
 LNC,0000059558,Lincoln Financial,financials,1976-06-30,2023-09-18,2007-03-05
+LNG,0000003570,Cheniere Energy,energy,2026-12-21,,2026-12-22
 LNT,0000352541,Alliant Energy,utilities,2016-07-01,,2016-07-01
 LO,0001424847,Lorillard Inc.,consumer_staples,2008-06-11,2015-06-11,2008-08-21
 LOW,0000060667,Lowe's,consumer_discretionary,1984-02-29,,2007-03-05
@@ -613,7 +614,7 @@ MO,0000764180,Altria,consumer_staples,1957-03-04,,2007-03-05
 MOH,0001179929,Molina Healthcare,health_care,2022-03-02,2026-03-23,2022-03-01
 MOLX,0000067472,Molex Inc.,information_technology,2007-03-05*,2013-12-10,2007-03-05
 MON,0001110783,Monsanto Co.,materials,2002-08-07,2018-06-07,2007-03-05
-MOS,0001285785,Mosaic Company (The),materials,2011-09-26,,2011-10-18
+MOS,0001285785,Mosaic Company (The),materials,2011-09-26,2026-12-22*,2011-10-18
 MOT,0000068505,Motorola Inc.,information_technology,2007-03-05*,2011-03-09*,2007-03-05
 MPC,0001510295,Marathon Petroleum,energy,2011-07-01,,2011-12-30
 MPWR,0001280452,Monolithic Power Systems,information_technology,2021-02-12,,2021-02-17
@@ -773,6 +774,7 @@ RKT,0001805284,Rocket Companies,financials,2026-12-04,,2026-12-06
 RL,0001037038,Ralph Lauren Corporation,consumer_discretionary,2007-02-02,,2007-03-05
 RMD,0000943819,ResMed,health_care,2017-07-26,,2017-07-26
 ROH,0000084792,Rohm & Haas,materials,2007-03-05*,2009-04-06*,2007-03-05
+ROIV,0001635088,Roivant Sciences,health_care,2026-12-21,,2026-12-22
 ROK,0001024478,Rockwell Automation,industrials,2000-03-12,,2007-03-05
 ROL,0000084839,"Rollins, Inc.",industrials,2018-10-01,,2018-10-01
 ROP,0000882835,Roper Technologies,information_technology,2009-12-23,,2009-12-20

@@ -39,7 +39,6 @@ APH,0000820313,Amphenol,information_technology
 APO,0001858681,Apollo Global Management,financials
 APP,0001751008,AppLovin,communication_services
 APTV,0001521332,Aptiv,consumer_discretionary
-ARE,0001035443,Alexandria Real Estate Equities,real_estate
 ARES,0001176948,Ares Management,financials
 ATO,0000731802,Atmos Energy,utilities
 AVGO,0001730168,Broadcom,information_technology
@@ -281,6 +280,7 @@ LIN,0001707925,Linde plc,materials
 LITE,0001633978,Lumentum,information_technology
 LLY,0000059478,Lilly (Eli),health_care
 LMT,0000936468,Lockheed Martin,industrials
+LNG,0000003570,Cheniere Energy,energy
 LNT,0000352541,Alliant Energy,utilities
 LOW,0000060667,Lowe's,consumer_discretionary
 LRCX,0000707549,Lam Research,information_technology
@@ -307,7 +307,6 @@ MLM,0000916076,Martin Marietta Materials,materials
 MMM,0000066740,3M,industrials
 MNST,0000865752,Monster Beverage,consumer_staples
 MO,0000764180,Altria,consumer_staples
-MOS,0001285785,Mosaic Company (The),materials
 MPC,0001510295,Marathon Petroleum,energy
 MPWR,0001280452,Monolithic Power Systems,information_technology
 MRK,0000310158,Merck & Co.,health_care
@@ -391,6 +390,7 @@ RJF,0000720005,Raymond James Financial,financials
 RKT,0001805284,Rocket Companies,financials
 RL,0001037038,Ralph Lauren Corporation,consumer_discretionary
 RMD,0000943819,ResMed,health_care
+ROIV,0001635088,Roivant Sciences,health_care
 ROK,0001024478,Rockwell Automation,industrials
 ROL,0000084839,"Rollins, Inc.",industrials
 ROP,0000882835,Roper Technologies,information_technology
